@@ -1,0 +1,432 @@
+:root {
+    --bg: #f4f7fb;
+    --panel: #ffffff;
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --line: #d9dee8;
+    --primary: #0f766e;
+    --primary-dark: #115e59;
+    --blue: #2563eb;
+    --gold: #b7791f;
+    --danger: #b91c1c;
+    --shadow: 0 18px 45px rgba(17, 24, 39, .10);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(circle at top left, rgba(15, 118, 110, .14), transparent 34%),
+        linear-gradient(135deg, #f8fafc 0%, var(--bg) 50%, #eef6f4 100%);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.auth-page {
+    min-height: 100vh;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.topbar {
+    align-items: center;
+    background: rgba(17, 24, 39, .96);
+    color: white;
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+    min-height: 64px;
+    padding: 0 28px;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.topbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.topbar nav a {
+    color: #e5e7eb;
+    font-size: 14px;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 1180px;
+    padding: 28px;
+}
+
+.panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(17, 24, 39, .06);
+    margin-bottom: 22px;
+    padding: 22px;
+}
+
+.login {
+    border: 0;
+    box-shadow: var(--shadow);
+    margin: 78px auto;
+    max-width: 440px;
+    padding: 30px;
+}
+
+.auth-header {
+    align-items: center;
+    color: #475569;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1180px;
+    padding: 26px 28px 0;
+}
+
+.auth-brand {
+    color: #0f172a;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.auth-header span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.auth-shell {
+    margin: 0 auto;
+    max-width: 1180px;
+    padding: 42px 28px 28px;
+}
+
+.hero-panel {
+    align-items: stretch;
+    background:
+        linear-gradient(135deg, rgba(255, 255, 255, .96), rgba(255, 255, 255, .78)),
+        linear-gradient(135deg, rgba(15, 118, 110, .12), rgba(37, 99, 235, .08));
+    border: 1px solid rgba(217, 222, 232, .85);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    display: grid;
+    gap: 34px;
+    grid-template-columns: minmax(0, .95fr) minmax(360px, 1.05fr);
+    padding: 34px;
+}
+
+.welcome-copy {
+    align-self: center;
+    max-width: 560px;
+}
+
+.welcome-copy h1 {
+    color: #0f172a;
+    font-size: 52px;
+    line-height: 1.05;
+    margin-bottom: 16px;
+}
+
+.welcome-copy p {
+    color: #475569;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.eyebrow {
+    color: var(--primary);
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.portal-grid {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: 1fr;
+    margin-top: 0;
+}
+
+.portal-card {
+    background: rgba(255, 255, 255, .9);
+    border: 1px solid rgba(217, 222, 232, .9);
+    border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(17, 24, 39, .07);
+    display: flex;
+    gap: 16px;
+    min-height: 126px;
+    padding: 18px;
+    transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+
+.portal-card:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+}
+
+.portal-icon {
+    align-items: center;
+    background: rgba(15, 118, 110, .12);
+    border-radius: 8px;
+    color: var(--primary-dark);
+    display: inline-flex;
+    font-size: 13px;
+    font-weight: 700;
+    height: 42px;
+    justify-content: center;
+    width: 42px;
+}
+
+.portal-card.student {
+    border-left: 4px solid var(--primary);
+}
+
+.portal-card.teacher {
+    border-left: 4px solid var(--blue);
+}
+
+.portal-card.admin {
+    border-left: 4px solid var(--gold);
+}
+
+.portal-card.teacher .portal-icon {
+    background: rgba(37, 99, 235, .12);
+    color: var(--blue);
+}
+
+.portal-card.admin .portal-icon {
+    background: rgba(183, 121, 31, .14);
+    color: var(--gold);
+}
+
+.portal-content {
+    display: grid;
+    flex: 1;
+    gap: 7px;
+}
+
+.portal-card strong {
+    color: var(--ink);
+    font-size: 20px;
+}
+
+.portal-card span {
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.portal-action {
+    align-self: end;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.portal-card.teacher .portal-action {
+    color: var(--blue);
+}
+
+.portal-card.admin .portal-action {
+    color: var(--gold);
+}
+
+.back-link {
+    color: var(--primary);
+    display: inline-block;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+h1, h2, h3 {
+    margin: 0 0 16px;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.grid {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.stat {
+    border-left: 4px solid var(--primary);
+}
+
+.stat strong {
+    display: block;
+    font-size: 32px;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.tabs a {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.tabs a.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+}
+
+.form-grid {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+label {
+    color: var(--muted);
+    display: grid;
+    font-size: 13px;
+    gap: 6px;
+}
+
+input, select {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font: inherit;
+    min-height: 42px;
+    padding: 9px 11px;
+    width: 100%;
+}
+
+input:focus, select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, .14);
+    outline: 0;
+}
+
+button, .button {
+    background: var(--primary);
+    border: 0;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    display: inline-flex;
+    font: inherit;
+    font-weight: 700;
+    justify-content: center;
+    padding: 10px 14px;
+}
+
+button:hover, .button:hover {
+    background: var(--primary-dark);
+}
+
+.danger {
+    background: var(--danger);
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border-bottom: 1px solid var(--line);
+    padding: 11px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.alert {
+    border-radius: 8px;
+    margin-bottom: 16px;
+    padding: 12px;
+}
+
+.alert.error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.alert.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+@media (max-width: 720px) {
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+
+    .auth-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 6px;
+        padding: 18px 18px 0;
+    }
+
+    .auth-shell {
+        padding: 24px 18px;
+    }
+
+    .hero-panel {
+        grid-template-columns: 1fr;
+        padding: 22px;
+    }
+
+    .welcome-copy h1 {
+        font-size: 36px;
+    }
+
+    .portal-card {
+        flex-direction: column;
+    }
+
+    .login {
+        margin-top: 34px;
+    }
+}
